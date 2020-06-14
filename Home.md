@@ -40,3 +40,9 @@ Checkout [this link](https://webpack.js.org/guides/typescript/)
 - Point the output of the webpack bundling to a file inside the resource `static` folder to make it available for linking into the necessary `*.html` files.
 
 - Run `npx webpack` to build the bundle
+
+## The necessary APIs:
+
+- [Apple Music API](https://developer.apple.com/documentation/applemusicapi)
+- [Spotify API](https://developer.spotify.com/console/get-track/?id=11dFghVXANMlKmJXsNCbNl&market=ES)
+
